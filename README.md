@@ -18,3 +18,11 @@ How to add a change:
 3. A teammate reviews and approves it, then merges it.
 
 Team:
+
+Ibrahim — Product Owner
+
+Faris — Software Developer
+
+Musleh — QA Tester
+
+Mohammed — QA Engineer
