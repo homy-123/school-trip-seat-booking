@@ -11,4 +11,18 @@ How to use it:
 
 How to add a change:
 
+1. Create an issue and a branch with your name.
+
+2. Make your change and open a pull request.
+
+3. A teammate reviews and approves it, then merges it.
+
 Team:
+
+Ibrahim — Product Owner
+
+Faris — Software Developer
+
+Musleh — QA Tester
+
+Mohammed — QA Engineer
